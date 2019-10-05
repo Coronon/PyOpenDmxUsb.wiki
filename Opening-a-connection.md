@@ -7,7 +7,7 @@ dmxClient = DMXClient(namedPipe_name)
 
 After you created a new instance of the DMXClient you need to connect it to the named pipe using .connect()
 ```py
-dmxClient.connect(messages=False)
+dmxClient.connect(verbose=False)
 ```
 Be considerate with when to execute .connect() as it will block until it connected to the Server.  
-The 'messages' argument enables verbose output.
+The 'verbose' argument enables verbose output.
