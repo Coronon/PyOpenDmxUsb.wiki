@@ -1,4 +1,4 @@
-# How to connect to the DMXServer
+# How can I connect to the DMXServer?
 In order to connect to the server you should create a new DMXClient instance and pass the name of the name dpipe you want to use. (This must be the same as passed to the DMXServer with the '-n' flag)
 
 ```py
